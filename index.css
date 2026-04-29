@@ -1,0 +1,237 @@
+body {
+    overflow: hidden;
+    background: linear-gradient(to right, #023, #302);
+}
+
+.slanted-edge-left {
+    width: 20%;
+    height: 100%;
+    clip-path: polygon(50% 0, 95% 0, 0% 100%, -50% 100%);
+    background: linear-gradient(to bottom right, #0ff, #79ffff);
+    animation: widenShrinkLeft 6s infinite ease-in-out;
+}
+
+.slanted-edge-right {
+    width: 20%;
+    height: 100%;
+    clip-path: polygon(100% 0, 150% 0, 50% 100%, 0% 100%);
+    background: linear-gradient(to bottom left, #ff00ff, #ff0079);
+    animation: widenShrinkRight 6s infinite ease-in-out;
+    animation-delay: 3s;
+}
+
+.text-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    gap: 1rem;
+}
+
+.horizontal-container {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.person {
+    text-align: center;
+    font-size: 0rem;
+    color: #000F;
+    background: #EEE4;
+    border-radius: 2%;
+    font-family: 'Courier New', Courier, monospace;
+    border: 0px solid #888A;
+    padding: 0px;
+    animation: textSmash 3s;
+    animation-delay: 1.5s;
+    animation-fill-mode: forwards;
+    opacity: 0;
+}
+
+.extra {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 1.35rem;
+    color: #000F;
+    background: #EEE1;
+    border-radius: 2%;
+    font-family: 'Courier New', Courier, monospace;
+    border: 3px solid #8881;
+    padding: 10px;
+    animation: textSmash 1s;
+}
+
+.classification {
+    text-align: left;
+    font-size: 0rem;
+    color: #000F;
+    background: #EEE4;
+    border-radius: 2%;
+    font-family: 'Courier New', Courier, monospace;
+    border: 0px solid #888A;
+    padding: 0px;
+    animation: textSmash 3s;
+    animation-delay: 3s;
+    animation-fill-mode: forwards;
+    opacity: 0;
+}
+
+.pages {
+    text-align: center;
+    font-size: 0rem;
+    color: #000F;
+    background: #EEE4;
+    border-radius: 2%;
+    font-family: 'Courier New', Courier, monospace;
+    border: 0px solid #888A;
+    padding: 0px;
+    animation: textSmash 3s;
+    animation-delay: 5s;
+    animation-fill-mode: forwards;
+    opacity: 0;
+}
+
+a {
+    color: white
+}
+
+.flex-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100vh;
+    position: relative;
+    filter: blur(20px);
+}
+
+@keyframes widenShrinkLeft {
+
+    0%,
+    100% {
+        clip-path: polygon(50% 0, 95% 0, 0% 100%, -50% 100%);
+    }
+
+    50% {
+        clip-path: polygon(40% 0, 105% 0, 10% 100%, -60% 100%);
+    }
+}
+
+@keyframes widenShrinkRight {
+
+    0%,
+    100% {
+        clip-path: polygon(100% 0, 150% 0, 50% 100%, 0% 100%);
+    }
+
+    50% {
+        clip-path: polygon(90% 0, 160% 0, 60% 100%, -10% 100%)
+    }
+
+}
+
+@keyframes textSmash {
+    0% {
+        font-size: 0rem;
+        color: #0000;
+        text-shadow: 1px 1px #ff007900, -1px -1px #00ffff00;
+        border: 0px solid #888A;
+        background: #EEE0;
+        border-radius: 100%;
+        padding: 0%;
+    }
+
+    10% {
+        border: 0px solid #888A;
+    }
+
+    11% {
+        border: 1px solid #888A;
+    }
+
+    15% {
+        border: 6px solid #888A;
+    }
+
+    20% {
+        border: 3px solid #888A;
+    }
+
+    30% {
+        font-size: 0rem;
+    }
+
+    45% {
+        text-shadow: 1px 1px #ff007900, -1px -1px #00ffff00;
+        border-radius: 100%;
+    }
+
+    50% {
+        font-size: 1.35rem;
+    }
+
+    60% {
+        text-shadow: 10px 10px #ff0079, -10px -10px #00ffff;
+    }
+
+    62% {
+        text-shadow: 0px 0px #ff0079, -0px -0px #00ffff;
+        background: #EEE0;
+    }
+
+    63% {
+        text-shadow: 0px 0px #FFF;
+    }
+
+    64% {
+        text-shadow: 0px -3px #FFF;
+    }
+
+    65% {
+        text-shadow: 0px 3px #000;
+    }
+
+    66% {
+        text-shadow: 2px -0px #FFF;
+    }
+
+    67% {
+        text-shadow: 0px -0px #000;
+        color: #0000;
+    }
+
+    80% {
+        background: #EEE4;
+    }
+
+    96% {
+        text-shadow: 0px -0px #000;
+    }
+
+    97% {
+        color: black;
+        text-shadow: 1px 1px #ff0079, -1px -1px #00ffff;
+    }
+
+    98% {
+        text-shadow: 0px -0px #000;
+    }
+
+    99% {
+        color: black;
+        text-shadow: 1px 1px #ff0079, -1px -1px #00ffff;
+    }
+
+    100% {
+        opacity: 1;
+        padding: 10px;
+        border: 3px solid #888A;
+        font-size: 1.2rem;
+    }
+}
